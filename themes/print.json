@@ -1,0 +1,48 @@
+{
+  "description": "Print: B-I-N-G-O column letters, navy on white, gold centre, ink-saving",
+  "layout": {
+    "cell": 216,
+    "line_width": 3,
+    "margin": 56,
+    "header": 184,
+    "padding": 18
+  },
+  "background": {
+    "color": "#FFFFFF",
+    "gradient_to": null,
+    "image": null,
+    "particles": {
+      "count": 0
+    }
+  },
+  "title": {
+    "_comment": "band_color = background colour: no visible band, but the letters sit right above their columns",
+    "text": "BINGO",
+    "font": "ArchivoBlack-Regular.ttf",
+    "size": 176,
+    "color": "#16233F",
+    "outline_color": null,
+    "outline_width": 0,
+    "line_spacing": 1.0,
+    "columns": true,
+    "band_color": "#FFFFFF"
+  },
+  "grid": {
+    "line_color": "#16233F",
+    "cell_color": "#FFFFFF",
+    "center_color": "#FFD966",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "BarlowCondensed-SemiBold.ttf",
+    "color": "#16233F",
+    "center_color": "#16233F",
+    "max_size": 40,
+    "min_size": 14,
+    "line_spacing": 1.12
+  },
+  "center_icon": {
+    "text": "",
+    "image": null
+  }
+}

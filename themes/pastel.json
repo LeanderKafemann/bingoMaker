@@ -1,0 +1,56 @@
+{
+  "description": "Pastel: lavender-to-peach gradient, rounded white tiles, bubbly title, pastel confetti, white heart on a pink centre tile",
+  "layout": {
+    "cell": 208,
+    "line_width": 14,
+    "margin": 38,
+    "header": 210,
+    "padding": 16
+  },
+  "background": {
+    "color": "#DCCEF5",
+    "gradient_to": "#FFD3BE",
+    "image": null,
+    "particles": {
+      "count": 190,
+      "sizes": [8, 10, 13, 17],
+      "weights": [30, 35, 25, 10],
+      "colors": ["#F49AC1", "#7FD6B9", "#FFD36E", "#8FBDF2", "#B39AEA", "#FFAA85"],
+      "opacity": [0.75, 1.0],
+      "shape": "circle"
+    }
+  },
+  "title": {
+    "text": "Bingo",
+    "font": "Sniglet-ExtraBold.ttf",
+    "size": 200,
+    "color": "#7A62C6",
+    "outline_color": "#FFFFFF",
+    "outline_width": 8,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "_comment": "transparent 14 px lines + rounded corners = separate tiles with gaps that show the gradient",
+    "line_color": "#00000000",
+    "cell_color": "#FFFFFF",
+    "center_color": "#F6AECB",
+    "cell_radius": 28
+  },
+  "text": {
+    "font": "AsapCondensed-SemiBold.ttf",
+    "color": "#4A4357",
+    "center_color": "#4F2E4D",
+    "max_size": 44,
+    "min_size": 14,
+    "line_spacing": 1.12
+  },
+  "center_icon": {
+    "text": "❤",
+    "font": "NotoSansSymbols2-Regular.ttf",
+    "image": null,
+    "color": "#FFFFFF",
+    "size": 0.78
+  }
+}

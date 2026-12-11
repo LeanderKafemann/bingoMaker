@@ -1,0 +1,59 @@
+{
+  "description": "Cyberpunk: glitched acid-yellow title over a neon-lit night skyline, rain, cyan grid, glitching yellow centre",
+  "_comment": "cyberpunk-skyline.png (a generated city silhouette with neon haze) is drawn for exactly this layout: the buildings stand on the top edge of the grid. If you change layout.margin, layout.header or the grid size, the skyline no longer lines up.",
+  "layout": {
+    "cell": 216,
+    "line_width": 4,
+    "margin": 48,
+    "header": 260,
+    "padding": 14
+  },
+  "background": {
+    "color": "#06040F",
+    "gradient_to": "#1A0626",
+    "image": "cyberpunk-skyline.png",
+    "particles": {
+      "_comment": "rain: thin vertical bars",
+      "count": 260,
+      "sizes": [18, 26, 36, 50],
+      "weights": [40, 30, 20, 10],
+      "colors": ["#00F0FF", "#5A7CFF", "#FF2A6D"],
+      "opacity": [0.12, 0.4],
+      "chars": "|",
+      "font": "ChakraPetch-SemiBold.ttf",
+      "shape": "circle"
+    }
+  },
+  "title": {
+    "text": "BINGO",
+    "font": "RubikGlitch-Regular.ttf",
+    "size": 170,
+    "color": "#FCEE0A",
+    "outline_color": "#FF2A6D",
+    "outline_width": 4,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#00F0FF",
+    "cell_color": "#0B0718E6",
+    "center_color": "#FCEE0A",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "ChakraPetch-SemiBold.ttf",
+    "color": "#E9F8FF",
+    "center_color": "#0A0A12",
+    "max_size": 44,
+    "min_size": 14,
+    "line_spacing": 1.1
+  },
+  "center_icon": {
+    "_comment": "cyberpunk-glitch.png: scanlines and a few glitch bars that keep clear of the text",
+    "text": "",
+    "image": "cyberpunk-glitch.png",
+    "size": 1.0,
+    "opacity": 1.0
+  }
+}

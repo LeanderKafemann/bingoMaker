@@ -1,0 +1,55 @@
+{
+  "description": "Arcade: 8-bit pixel lettering, pixel stars, maze-blue grid, coin-yellow centre on navy",
+  "layout": {
+    "cell": 214,
+    "line_width": 10,
+    "margin": 35,
+    "header": 211,
+    "padding": 16
+  },
+  "background": {
+    "color": "#121850",
+    "gradient_to": "#05061A",
+    "image": null,
+    "particles": {
+      "count": 520,
+      "sizes": [2, 4, 6, 8],
+      "weights": [45, 35, 14, 6],
+      "colors": ["#FFFFFF", "#FFFFFF", "#00E5FF", "#FFE100", "#FF4FD8"],
+      "opacity": [0.35, 1.0],
+      "shape": "square"
+    }
+  },
+  "title": {
+    "text": "BINGO",
+    "font": "PressStart2P-Regular.ttf",
+    "size": 176,
+    "color": "#FFE100",
+    "outline_color": "#FF2E3C",
+    "outline_width": 6,
+    "line_spacing": 1.0,
+    "columns": true,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#3A50FF",
+    "cell_color": "#05061A",
+    "center_color": "#FFC800",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "Jersey10-Regular.ttf",
+    "color": "#9FF3FF",
+    "center_color": "#0A0D2A",
+    "max_size": 56,
+    "min_size": 14,
+    "line_spacing": 1.0
+  },
+  "center_icon": {
+    "text": "★",
+    "font": "PressStart2P-Regular.ttf",
+    "image": null,
+    "color": "#E8890080",
+    "size": 0.92
+  }
+}

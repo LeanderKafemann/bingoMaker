@@ -1,0 +1,47 @@
+{
+  "description": "Star Wars: logo lettering, starfield, yellow on black",
+  "layout": {
+    "cell": 216,
+    "line_width": 4,
+    "margin": 48,
+    "header": 210,
+    "padding": 16
+  },
+  "background": {
+    "color": "#000000",
+    "particles": {
+      "count": 500,
+      "sizes": [1, 3, 5],
+      "weights": [85, 13, 2],
+      "colors": ["#FFFFFF"],
+      "opacity": [0.31, 1.0]
+    }
+  },
+  "title": {
+    "text": "bingo",
+    "font": "Starjedi.ttf",
+    "size": 200,
+    "color": "#000000",
+    "outline_color": "#FFE81F",
+    "outline_width": 5
+  },
+  "grid": {
+    "line_color": "#FFE81F",
+    "cell_color": "#000000B4",
+    "center_color": "#FFE81F"
+  },
+  "text": {
+    "font": "NewsCycle-Bold.ttf",
+    "color": "#FFE81F",
+    "center_color": "#000000",
+    "max_size": 44,
+    "min_size": 14,
+    "line_spacing": 1.15
+  },
+  "center_icon": {
+    "text": "$",
+    "font": "Starjedi.ttf",
+    "color": "#ECD200",
+    "size": 0.74
+  }
+}

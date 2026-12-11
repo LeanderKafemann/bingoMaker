@@ -1,0 +1,57 @@
+{
+  "description": "Vintage: aged newsprint, red fat-face headline, brown-black serif type, deep red star centre",
+  "layout": {
+    "cell": 220,
+    "line_width": 2,
+    "margin": 44,
+    "header": 210,
+    "padding": 11
+  },
+  "background": {
+    "color": "#F4EAD3",
+    "gradient_to": "#ECDEBF",
+    "image": null,
+    "particles": {
+      "count": 1200,
+      "sizes": [1, 2, 3, 4],
+      "weights": [55, 28, 12, 5],
+      "colors": ["#5C3D22", "#7A5530", "#9B7444"],
+      "opacity": [0.12, 0.45],
+      "shape": "circle"
+    }
+  },
+  "title": {
+    "text": "BINGO",
+    "font": "AbrilFatface-Regular.ttf",
+    "size": 230,
+    "color": "#8E1C1C",
+    "outline_color": null,
+    "outline_width": 0,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#2B1E16",
+    "cell_color": "#FFF9EC73",
+    "center_color": "#8E1C1C",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "OldStandard-Bold.ttf",
+    "color": "#2B1E16",
+    "center_color": "#F6ECD4",
+    "max_size": 40,
+    "min_size": 14,
+    "line_spacing": 1.15
+  },
+  "center_icon": {
+    "_comment": "the star needs fonts/NotoSansSymbols2-Regular.ttf (OFL) - keep it bundled",
+    "text": "★",
+    "font": "NotoSansSymbols2-Regular.ttf",
+    "image": null,
+    "color": "#A3302A",
+    "size": 0.77,
+    "opacity": 1.0
+  }
+}

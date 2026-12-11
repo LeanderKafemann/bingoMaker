@@ -1,0 +1,56 @@
+{
+  "description": "Chalkboard: lecture-hall blackboard, chalk dust, handwritten chalk, chalk-yellow centre circled in chalk",
+  "layout": {
+    "cell": 216,
+    "line_width": 3,
+    "margin": 51,
+    "header": 210,
+    "padding": 13
+  },
+  "background": {
+    "color": "#3A4F45",
+    "gradient_to": "#24332C",
+    "image": null,
+    "particles": {
+      "count": 12000,
+      "sizes": [1, 2, 3, 4],
+      "weights": [70, 22, 7, 1],
+      "colors": ["#FFFFFF", "#FFFFFF", "#F3EFD9", "#F2DD84", "#101814"],
+      "opacity": [0.04, 0.3],
+      "chars": "",
+      "shape": "square"
+    }
+  },
+  "title": {
+    "text": "Bingo!",
+    "font": "CabinSketch-Bold.ttf",
+    "size": 200,
+    "color": "#F0EDE3",
+    "outline_color": null,
+    "outline_width": 0,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#F0EDE3C4",
+    "cell_color": "#00000000",
+    "center_color": "#F2DD84",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "JustAnotherHand-Regular.ttf",
+    "color": "#F0EDE3",
+    "center_color": "#22312A",
+    "max_size": 57,
+    "min_size": 14,
+    "line_spacing": 1.1
+  },
+  "center_icon": {
+    "text": "O",
+    "font": "CabinSketch-Bold.ttf",
+    "image": null,
+    "color": "#FBF1C6",
+    "size": 0.88
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "description": "Lord of the Rings: scorched parchment, gold film-logo lettering, calligraphic brown ink and a golden One Ring centre",
+  "layout": {
+    "cell": 216,
+    "line_width": 3,
+    "margin": 51,
+    "header": 210,
+    "padding": 14
+  },
+  "background": {
+    "color": "#F4E7C5",
+    "gradient_to": "#D9BC85",
+    "image": "lotr-parchment.png",
+    "particles": {
+      "count": 700,
+      "sizes": [1, 2, 3, 5],
+      "weights": [55, 28, 13, 4],
+      "colors": ["#6B4520", "#8A5A2B", "#4A2E14"],
+      "opacity": [0.08, 0.32],
+      "shape": "circle"
+    }
+  },
+  "title": {
+    "text": "Bingo",
+    "font": "Ringbearer.ttf",
+    "size": 200,
+    "color": "#CF9E2A",
+    "outline_color": "#3B2410",
+    "outline_width": 4,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#4A2E14",
+    "cell_color": "#FFF6DC8C",
+    "center_color": "#C4922A",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "Fondamento-Regular.ttf",
+    "color": "#301D0D",
+    "center_color": "#2A1606",
+    "max_size": 44,
+    "min_size": 14,
+    "line_spacing": 1.12
+  },
+  "center_icon": {
+    "text": "⭘",
+    "font": "NotoSansSymbols2-Regular.ttf",
+    "image": null,
+    "color": "#F4D272",
+    "size": 0.84,
+    "opacity": 1.0
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "description": "Christmas: snowfall on fir green, gold lettering, cream tiles, red snowflake centre",
+  "layout": {
+    "cell": 214,
+    "line_width": 10,
+    "margin": 35,
+    "header": 240,
+    "padding": 16
+  },
+  "background": {
+    "color": "#0A2C1F",
+    "gradient_to": "#185A3D",
+    "particles": {
+      "count": 1500,
+      "sizes": [2, 3, 4, 6, 9],
+      "weights": [40, 28, 18, 10, 4],
+      "colors": ["#FFFFFF"],
+      "opacity": [0.3, 1.0],
+      "shape": "circle"
+    }
+  },
+  "title": {
+    "text": "Bingo",
+    "font": "BerkshireSwash-Regular.ttf",
+    "size": 200,
+    "color": "#F5D17A",
+    "outline_color": "#06190F",
+    "outline_width": 3,
+    "line_spacing": 1.0
+  },
+  "grid": {
+    "_comment": "invisible lines + rounded corners = separate tiles with the snow falling between them",
+    "line_color": "#00000000",
+    "cell_color": "#FFF8E8",
+    "center_color": "#9E1A22",
+    "cell_radius": 14
+  },
+  "text": {
+    "font": "PT_Sans-Narrow-Web-Bold.ttf",
+    "color": "#173D2C",
+    "center_color": "#FFF1C9",
+    "max_size": 44,
+    "min_size": 14,
+    "line_spacing": 1.15
+  },
+  "center_icon": {
+    "text": "❄",
+    "font": "NotoSansSymbols2-Regular.ttf",
+    "color": "#AF3F34",
+    "size": 0.85
+  }
+}

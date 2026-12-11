@@ -1,0 +1,58 @@
+{
+  "description": "Harry Potter: gold logo lettering under a starry night sky, parchment fields, golden seal with lightning bolt",
+  "layout": {
+    "cell": 216,
+    "line_width": 4,
+    "margin": 48,
+    "header": 240,
+    "padding": 12
+  },
+  "background": {
+    "color": "#1A2A5C",
+    "gradient_to": "#05081A",
+    "image": null,
+    "particles": {
+      "count": 520,
+      "sizes": [6, 9, 13, 18, 26],
+      "weights": [38, 28, 18, 11, 5],
+      "colors": ["#F6D985", "#FFF3CF", "#FFFFFF", "#E2B84F"],
+      "opacity": [0.35, 1.0],
+      "chars": "✦✦✦✧✧⋆··",
+      "font": "NotoSansSymbols2-Regular.ttf",
+      "shape": "circle"
+    }
+  },
+  "title": {
+    "text": "Bingo",
+    "font": "HarryP.ttf",
+    "size": 240,
+    "color": "#F0CB6A",
+    "outline_color": "#5C3D0E",
+    "outline_width": 3,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#C9A24A",
+    "cell_color": "#F3E6C6",
+    "center_color": "#741C28",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "Neuton-Bold.ttf",
+    "color": "#3A2312",
+    "center_color": "#4A0E18",
+    "max_size": 44,
+    "min_size": 14,
+    "line_spacing": 1.1
+  },
+  "center_icon": {
+    "text": "",
+    "font": "NewsCycle-Bold.ttf",
+    "image": "harrypotter-seal.png",
+    "color": "#00000033",
+    "size": 1.0,
+    "opacity": 1.0
+  }
+}

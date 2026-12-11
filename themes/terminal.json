@@ -1,0 +1,58 @@
+{
+  "description": "Terminal: phosphor-green monospace on black, binary code rain, > bingo_ prompt",
+  "layout": {
+    "cell": 216,
+    "line_width": 3,
+    "margin": 48,
+    "header": 210,
+    "padding": 12
+  },
+  "background": {
+    "color": "#071A0E",
+    "gradient_to": "#010402",
+    "image": null,
+    "particles": {
+      "count": 1400,
+      "sizes": [11, 14, 18, 24],
+      "weights": [45, 30, 18, 7],
+      "colors": ["#0C3017", "#0C3017", "#10401D", "#10401D", "#165726", "#1F7535"],
+      "opacity": [1.0, 1.0],
+      "chars": "01",
+      "font": "VT323-Regular.ttf",
+      "shape": "square"
+    }
+  },
+  "title": {
+    "text": "> bingo_",
+    "font": "VT323-Regular.ttf",
+    "size": 200,
+    "color": "#33FF66",
+    "outline_color": "#33FF66",
+    "outline_width": 2,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#1E9646",
+    "cell_color": "#020603D9",
+    "center_color": "#33FF66",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "IosevkaCharonMono-Bold.ttf",
+    "color": "#2BD957",
+    "center_color": "#03200B",
+    "max_size": 36,
+    "min_size": 12,
+    "line_spacing": 1.15
+  },
+  "center_icon": {
+    "text": ">_",
+    "font": "VT323-Regular.ttf",
+    "image": null,
+    "color": "#24C94E",
+    "size": 0.69,
+    "opacity": 1.0
+  }
+}

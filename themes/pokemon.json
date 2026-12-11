@@ -1,0 +1,58 @@
+{
+  "description": "Pokemon: yellow logo lettering with a blue outline on a sky-blue gradient, white rounded tiles, red centre with a ball emblem",
+  "layout": {
+    "cell": 208,
+    "line_width": 12,
+    "margin": 44,
+    "header": 240,
+    "padding": 12
+  },
+  "background": {
+    "color": "#CDEBFF",
+    "gradient_to": "#3479D0",
+    "image": null,
+    "particles": {
+      "count": 70,
+      "sizes": [16, 26, 40],
+      "weights": [50, 35, 15],
+      "colors": ["#FFFFFF"],
+      "opacity": [0.3, 0.7],
+      "chars": "◓◓◓✦",
+      "font": "NotoSansSymbols2-Regular.ttf",
+      "shape": "circle"
+    }
+  },
+  "title": {
+    "text": "Bingo",
+    "font": "Ketchum.otf",
+    "size": 260,
+    "color": "#FFCB05",
+    "outline_color": "#2A4FA8",
+    "outline_width": 15,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "_comment": "invisible lines + rounded corners = separate tiles",
+    "line_color": "#00000000",
+    "cell_color": "#FFFFFF",
+    "center_color": "#E42A2E",
+    "cell_radius": 18
+  },
+  "text": {
+    "font": "ChangaOne-Regular.ttf",
+    "color": "#1B2A5E",
+    "center_color": "#FFFFFF",
+    "max_size": 44,
+    "min_size": 14,
+    "line_spacing": 1.05
+  },
+  "center_icon": {
+    "_comment": "pokemon-emblem.png is a one-colour ball silhouette (drawn from circles and a band) in a darker red than the centre field",
+    "text": "",
+    "image": "pokemon-emblem.png",
+    "size": 0.92,
+    "opacity": 1.0
+  }
+}

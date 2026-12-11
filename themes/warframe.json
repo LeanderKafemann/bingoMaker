@@ -1,0 +1,58 @@
+{
+  "description": "Warframe: Orokin gold on the void, wide sleek lettering, art-deco gold frame, ivory text, void-sun emblem on a gold centre",
+  "_comment": "warframe-frame.png (a generated overlay: glow behind the title, double gold frame, art-deco corners, a rule above the grid) is drawn for exactly this layout.",
+  "layout": {
+    "cell": 216,
+    "line_width": 3,
+    "margin": 56,
+    "header": 230,
+    "padding": 14
+  },
+  "background": {
+    "color": "#0C1018",
+    "gradient_to": "#04050A",
+    "image": "warframe-frame.png",
+    "particles": {
+      "_comment": "gold and teal dust",
+      "count": 240,
+      "sizes": [2, 3, 4, 6],
+      "weights": [45, 30, 18, 7],
+      "colors": ["#D8B66A", "#F2E2BA", "#49D6C8"],
+      "opacity": [0.15, 0.7],
+      "chars": "",
+      "shape": "circle"
+    }
+  },
+  "title": {
+    "text": "BINGO",
+    "font": "Michroma-Regular.ttf",
+    "size": 130,
+    "color": "#F2EBDD",
+    "outline_color": "#B8954F",
+    "outline_width": 2,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#B8954F",
+    "cell_color": "#0A0D15D9",
+    "center_color": "#C9A75A",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "Rajdhani-SemiBold.ttf",
+    "color": "#EEE6D6",
+    "center_color": "#14100A",
+    "max_size": 46,
+    "min_size": 14,
+    "line_spacing": 1.0
+  },
+  "center_icon": {
+    "_comment": "warframe-emblem.png: rings, rays and a four-pointed star in a dark translucent tone",
+    "text": "",
+    "image": "warframe-emblem.png",
+    "size": 0.96,
+    "opacity": 1.0
+  }
+}

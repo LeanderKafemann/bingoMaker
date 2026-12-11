@@ -1,0 +1,40 @@
+{
+  "description": "Classic: the traditional bingo card, white B-I-N-G-O on a royal blue band, red free-space star",
+  "layout": {
+    "cell": 216,
+    "line_width": 6,
+    "margin": 42,
+    "header": 190,
+    "padding": 20
+  },
+  "background": {
+    "color": "#FFFFFF"
+  },
+  "title": {
+    "text": "BINGO",
+    "font": "ArchivoBlack-Regular.ttf",
+    "size": 175,
+    "color": "#FFFFFF",
+    "columns": true,
+    "band_color": "#1D45B0"
+  },
+  "grid": {
+    "line_color": "#0F1A3C",
+    "cell_color": "#FFFFFF",
+    "center_color": "#C8102E"
+  },
+  "text": {
+    "font": "BarlowCondensed-SemiBold.ttf",
+    "color": "#000000",
+    "center_color": "#FFFFFF",
+    "max_size": 46,
+    "min_size": 14,
+    "line_spacing": 1.15
+  },
+  "center_icon": {
+    "text": "★",
+    "font": "NotoSansSymbols2-Regular.ttf",
+    "color": "#8E0B21",
+    "size": 0.87
+  }
+}

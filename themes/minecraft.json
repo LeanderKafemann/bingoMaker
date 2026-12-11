@@ -1,0 +1,49 @@
+{
+  "description": "Minecraft: grass-block header with blocky BINGOCRAFT lettering, stone-block fields in a pixel font, diamond-block centre with a pickaxe",
+  "_comment": "minecraft-background.png (a generated pixel texture) is drawn for exactly this layout: grass over dirt, plus a stone block behind every field and a diamond block behind the centre that show through the translucent field colours. If you change the layout or remove the title, make cell_color and center_color opaque.",
+  "layout": {
+    "cell": 216,
+    "line_width": 6,
+    "margin": 42,
+    "header": 210,
+    "padding": 14
+  },
+  "background": {
+    "color": "#79553A",
+    "gradient_to": null,
+    "image": "minecraft-background.png"
+  },
+  "title": {
+    "text": "BINGOCRAFT",
+    "font": "Minercraftory.ttf",
+    "size": 200,
+    "color": "#C6C6C6",
+    "outline_color": "#1B1B1B",
+    "outline_width": 6,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#1B1B1B",
+    "cell_color": "#B4B4B4B4",
+    "center_color": "#4FD8D0A0",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "Jersey20-Regular.ttf",
+    "color": "#1B1B1B",
+    "center_color": "#05302C",
+    "max_size": 48,
+    "min_size": 14,
+    "line_spacing": 1.0
+  },
+  "center_icon": {
+    "text": "⛏",
+    "font": "MinecraftStandard.otf",
+    "image": null,
+    "color": "#36BAB2",
+    "size": 0.77,
+    "opacity": 1.0
+  }
+}

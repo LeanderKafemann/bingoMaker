@@ -1,0 +1,53 @@
+{
+  "description": "Music: sheet music with the title written on a staff (clef, notes, final barline), piano keys along the bottom, gold treble clef on a black centre",
+  "_comment": "music-staff.png (a generated overlay: staff, clef, 4/4, notes, barline and keyboard) is drawn for exactly this layout. The staff is centred on the title, and the notes leave room for a title about as wide as 'Bingo'. The title outline in the paper colour cuts the staff lines around the letters.",
+  "layout": {
+    "cell": 216,
+    "line_width": 4,
+    "margin": 48,
+    "header": 240,
+    "padding": 16
+  },
+  "background": {
+    "color": "#FCFAF5",
+    "gradient_to": "#F1EBDD",
+    "image": "music-staff.png",
+    "particles": {
+      "count": 0
+    }
+  },
+  "title": {
+    "text": "Bingo",
+    "font": "GreatVibes-Regular.ttf",
+    "size": 190,
+    "color": "#221E1C",
+    "outline_color": "#FCFAF5",
+    "outline_width": 8,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#221E1C",
+    "cell_color": "#FFFFFF",
+    "center_color": "#1B1817",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "CrimsonText-Bold.ttf",
+    "color": "#221E1C",
+    "center_color": "#FFFFFF",
+    "max_size": 46,
+    "min_size": 14,
+    "line_spacing": 1.05
+  },
+  "center_icon": {
+    "_comment": "U+1D11E (treble clef) from Noto Music",
+    "text": "𝄞",
+    "font": "NotoMusic-Regular.ttf",
+    "image": null,
+    "color": "#C9A22790",
+    "size": 0.92,
+    "opacity": 1.0
+  }
+}

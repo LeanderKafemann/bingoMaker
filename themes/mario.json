@@ -1,0 +1,56 @@
+{
+  "description": "Super Mario: brick-block fields under a cloudy sky, red logo lettering, golden ? block in the centre",
+  "layout": {
+    "cell": 216,
+    "line_width": 6,
+    "margin": 42,
+    "header": 220,
+    "padding": 14
+  },
+  "background": {
+    "color": "#5C94FC",
+    "gradient_to": "#A4E58A",
+    "image": null,
+    "particles": {
+      "count": 40,
+      "sizes": [90, 130, 180, 240],
+      "weights": [30, 30, 25, 15],
+      "colors": ["#FFFFFF"],
+      "opacity": [0.4, 0.75],
+      "chars": "☁",
+      "font": "NotoSansSymbols2-Regular.ttf"
+    }
+  },
+  "title": {
+    "text": "BINGO",
+    "font": "SuperMario256.ttf",
+    "size": 200,
+    "color": "#E52521",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "line_spacing": 1.0,
+    "columns": false,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#000000",
+    "cell_color": "#BE480C",
+    "center_color": "#F8B800",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "Chewy-Regular.ttf",
+    "color": "#FFFFFF",
+    "center_color": "#4A2400",
+    "max_size": 46,
+    "min_size": 14,
+    "line_spacing": 1.1
+  },
+  "center_icon": {
+    "_comment": "mario-qblock.png is a transparent overlay (bevel, four rivets, a big '?') that turns the gold centre field into a ? block",
+    "text": "",
+    "image": "mario-qblock.png",
+    "size": 1.0,
+    "opacity": 1.0
+  }
+}

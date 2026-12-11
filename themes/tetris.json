@@ -1,0 +1,54 @@
+{
+  "description": "Tetris: falling blocks in the seven tetromino colours, pixel title, a yellow block in the centre",
+  "layout": {
+    "cell": 216,
+    "line_width": 12,
+    "margin": 44,
+    "header": 200,
+    "padding": 16
+  },
+  "background": {
+    "color": "#0E1030",
+    "gradient_to": "#030309",
+    "image": null,
+    "particles": {
+      "count": 260,
+      "sizes": [5, 9, 14, 20, 26],
+      "weights": [30, 25, 20, 15, 10],
+      "colors": ["#00E5FF", "#FFD60A", "#A83CFF", "#3BE14A", "#FF3344", "#2F6BFF", "#FF9418"],
+      "opacity": [0.55, 1.0],
+      "shape": "square"
+    }
+  },
+  "title": {
+    "text": "BINGO",
+    "font": "PressStart2P-Regular.ttf",
+    "size": 150,
+    "color": "#FFFFFF",
+    "outline_color": "#05060F",
+    "outline_width": 6,
+    "line_spacing": 1.0,
+    "columns": true,
+    "band_color": null
+  },
+  "grid": {
+    "line_color": "#2A3060",
+    "cell_color": "#090B1C",
+    "center_color": "#FFD60A",
+    "cell_radius": 0
+  },
+  "text": {
+    "font": "Khand-Bold.ttf",
+    "color": "#F3F5FF",
+    "center_color": "#1A1405",
+    "max_size": 44,
+    "min_size": 14,
+    "line_spacing": 1.08
+  },
+  "center_icon": {
+    "text": "",
+    "image": "tetris-block.png",
+    "size": 1.0,
+    "opacity": 1.0
+  }
+}
