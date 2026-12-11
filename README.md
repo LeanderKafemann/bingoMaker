@@ -13,7 +13,7 @@ python3 bingo.py -n 20 -t print   # 20 cards in the printer-friendly theme
 The cards are saved to `bingos/bingo_01.png`, `bingo_02.png`, ... Card images
 (and a `bingos.json` describing other cards) left in that folder by an earlier
 run are removed, so the folder always holds one set of cards.
-Requires Pillow 10.1 or newer: `python3 -m pip install pillow`
+Requires Pillow 10.1 or newer: `python3 -m pip install -r requirements.txt`
 
 To play a card on screen instead of on paper, add `--play` (see [Playing on screen](#playing-on-screen)):
 
