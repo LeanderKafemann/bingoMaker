@@ -1,0 +1,6 @@
+# bingoMaker:  python3 -m pip install -r requirements.txt
+Pillow>=10.1
+
+# The bingo app (bingo.py --play) also needs Tkinter, which is not installed with pip:
+# it comes with Python from python.org; on Linux see "Installing Tkinter" in README.md
+# (Arch Linux: sudo pacman -S tk).
